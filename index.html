@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Koptum</title>
+<meta http-equiv="refresh" content="1; url=https://koptum.store">
+<style>body{font-family:system-ui,sans-serif;background:#1c1f1d;color:#e8e6df;display:grid;place-items:center;height:100vh;margin:0}a{color:#9fd0a6}</style>
+</head>
+<body>
+<p>Koptum sayfasına yönlendiriliyorsunuz. <a href="https://koptum.store">Gitmezse buraya dokunun.</a></p>
+<script>
+// Uygulama herkese açılınca yalnız iki satırı doldurun:
+var STORES = {
+  android: "",  // örn. https://play.google.com/store/apps/details?id=com.koptum.app
+  ios: ""       // örn. https://apps.apple.com/tr/app/koptum/idXXXXXXXXX
+};
+var FALLBACK = "https://koptum.store";
+var ua = navigator.userAgent || "";
+var target = FALLBACK;
+if (/android/i.test(ua) && STORES.android) target = STORES.android;
+else if (/iphone|ipad|ipod/i.test(ua) && STORES.ios) target = STORES.ios;
+// Kutudan gelen e ve c değerleri dış sitelere taşınmaz.
+location.replace(target);
+</script>
+</body>
+</html>
